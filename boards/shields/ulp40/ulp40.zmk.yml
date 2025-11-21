@@ -1,0 +1,12 @@
+file_format: "1"
+id: ulp40
+name: ULP40
+type: shield
+url: https://github.com/crehmann/ulp40
+requires: [pro_micro]
+features:
+  - keys
+  - display
+siblings:
+  - ulp40_left
+  - ulp40_right

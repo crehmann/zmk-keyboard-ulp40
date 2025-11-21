@@ -1,0 +1,5 @@
+config SHIELD_ULP40_LEFT
+	def_bool $(shields_list_contains,ulp40_left)
+
+config SHIELD_ULP40_RIGHT
+	def_bool $(shields_list_contains,ulp40_right)
